@@ -25,7 +25,7 @@ imageInput.addEventListener("change", async (event) => {
     const formData = new FormData();
     formData.append("image", file);
 
-    const IMGBB_API_KEY = "d96c7cacb366e5c9587da66fc7e4c5df";
+    const IMGBB_API_KEY = "16abcdff43b924d5177e7f4fa56245d0";
 
     const response = await fetch(`https://api.imgbb.com/1/upload?key=${IMGBB_API_KEY}`, {
       method: "POST",
