@@ -3,6 +3,7 @@ let sex = "m";                    // domyślnie mężczyzna
 
 // ==================== UPLOAD ZDJĘCIA - ImgBB ====================
 
+
 const upload = document.querySelector(".upload");
 const imageInput = document.createElement("input");
 
@@ -27,10 +28,13 @@ imageInput.addEventListener("change", async (event) => {
 
     const IMGBB_API_KEY = "16abcdff43b924d5177e7f4fa56245d0";
 
-    const response = await fetch(`https://api.imgbb.com/1/upload?key=${IMGBB_API_KEY}`, {
-      method: "POST",
-      body: formData
-    });
+    const response = await fetch(
+      `https://api.imgbb.com/1/upload?key=${IMGBB_API_KEY}`,
+      {
+        method: "POST",
+        body: formData
+      }
+    );
 
     const result = await response.json();
 
